@@ -1,0 +1,34 @@
+{
+  "name": "employee-operations-portal",
+  "version": "1.0.0",
+  "description": "RESTful Employee Management API built with Node.js, Express.js, MongoDB, and Docker.",
+
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "docker",
+    "rest-api",
+    "backend",
+    "employee-management"
+  ],
+
+  "author": "Dineshkumar Saravanan",
+  "license": "MIT",
+
+  "type": "commonjs",
+
+  "main": "server.js",
+
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"No tests specified\""
+  },
+
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.4"
+  }
+}

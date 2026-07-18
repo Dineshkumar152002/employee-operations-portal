@@ -1,0 +1,25 @@
+services:
+
+  mongodb:
+    image: mongo
+    container_name: mongodb
+
+    volumes:
+      - mongodb-data:/data/db
+
+  employee-portal:
+    build: .
+    container_name: employee-portal
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      PORT: 3000
+      MONGO_URI: mongodb://mongodb:27017/employees
+
+    depends_on:
+      - mongodb
+
+volumes:
+  mongodb-data:
